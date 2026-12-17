@@ -1,0 +1,20 @@
+company,metric,period,value,unit,yoy,source,source_date,url,notes
+Wise,Cross-border volume,Q2 FY27 (qtr ended 2026-09-30),71.7,$B,+22%,Wise Q2 FY27 results (GlobeNewswire),2026-10-15,https://www.globenewswire.com/news-release/2026/11/12/3402135/0/en/wise-group-plc-h1-results-for-fiscal-year-2027.html,Cross-border only; not total payments volume
+Wise,Cross-border take rate,Q2 FY27,0.49,%,-3 bps,Wise Q2 FY27 results,2026-10-15,,Cross-border revenue / cross-border volume
+Wise,Net revenue,Q2 FY27,739.1,$M,+21%,Wise Q2 FY27 results,2026-10-15,,Includes card/other + net interest income
+Wise,Active customers (quarter),Q2 FY27,12.503,M,+20%,Wise Q2 FY27 results,2026-10-15,,Quarterly active; H1 active 16.2M
+Wise,Customer holdings,2026-09-30,43.5,$B,+28%,Wise H1 FY27 results,2026-11-12,https://www.globenewswire.com/news-release/2026/11/12/3402135/0/en/wise-group-plc-h1-results-for-fiscal-year-2027.html,Incl $11.4B assets under custody
+Wise,Cross-border volume,H1 FY27 (6mo ended 2026-09-30),141.0,$B,+24%,Wise H1 FY27 results,2026-11-12,https://www.globenewswire.com/news-release/2026/11/12/3402135/0/en/wise-group-plc-h1-results-for-fiscal-year-2027.html,22% constant currency
+Wise,Cross-border revenue,H1 FY27,705.0,$M,+19%,Wise H1 FY27 results,2026-11-12,,Take rate 0.50% vs 0.52%
+Wise,Card and other revenue,H1 FY27,397.2,$M,+36%,Wise H1 FY27 results,2026-11-12,,Card revenue $252.0M +43%
+Wise,Net revenue,H1 FY27,1453.1,$M,+23%,Wise H1 FY27 results,2026-11-12,,
+Wise,Income before tax,H1 FY27,334.9,$M,+9%,Wise H1 FY27 results,2026-11-12,,Margin ~23% of net revenue
+Wise,Business cross-border volume,H1 FY27,43.6,$B,+35%,Wise H1 FY27 results,2026-11-12,,31% of cross-border volume; business take 0.38%
+Wise,Instant transfers share,Q2 FY27,78,%,+4 pts,Wise Q2 FY27 results,2026-10-15,,
+PayPal,Total payment volume (TPV),Q3 2026 (qtr ended 2026-09-30),487.138,$B,+6%,PayPal Q3 2026 earnings release (8-K Ex 99.1),2026-10-27,https://s205.q4cdn.com/875401827/files/content_files/PYPL-3Q-26-Earnings-Release.pdf,"All payments incl domestic, PSP/Braintree, Venmo; NOT cross-border only"
+PayPal,Net revenues,Q3 2026,8584,$M,+2%,PayPal Q3 2026 earnings release,2026-10-27,https://s205.q4cdn.com/875401827/files/content_files/PYPL-3Q-26-Earnings-Release.pdf,1% currency-neutral
+PayPal,Active accounts,Q3 2026,440,M,+0.6%,PayPal Q3 2026 earnings release,2026-10-27,,+1.6M sequential
+PayPal,Payment transactions,Q3 2026,6.8,B,+7%,PayPal Q3 2026 earnings release,2026-10-27,,TPA 60.8 TTM +6%
+PayPal,Transaction margin dollars,Q3 2026,3950,$M,+2%,PayPal Q3 2026 earnings release,2026-10-27,,"46.0% of net revenues; ex-interest $3,661M +3%"
+PayPal,GAAP operating margin,Q3 2026,16.3,%,-173 bps,PayPal Q3 2026 earnings release,2026-10-27,,Non-GAAP 18.8% +16 bps
+PayPal,Venmo TPV,Q3 2026,96.81,$B,+14%,PayPal Q3 2026 earnings/call reporting,2026-10-27,,~20% of TPV
